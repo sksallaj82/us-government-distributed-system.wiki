@@ -1,0 +1,2 @@
+- Create an agent for each key role in government
+- Create an archive that details trends of prosperity - event sourcing the states of our economy
