@@ -1,2 +1,3 @@
 - Create an agent for each key role in government
 - Create an archive that details trends of prosperity - event sourcing the states of our economy
+- Why am I creating a state with governor? This is a distributed system, every location with a population will have access to this government! Keep in mind, we should also have a variant module to cater to each locale. As a collective this is very useful, so we can collect as much information about what it means to be prosperous that could be shared across the country.
